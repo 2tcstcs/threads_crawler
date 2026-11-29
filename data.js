@@ -58,20 +58,5 @@ window.crawledData = [
     "last_seen": 1795740758,
     "source": "Threads Web",
     "first_seen": 1795719158
-  },
-  {
-    "id": "DgNeQgHj4OR",
-    "username": "joecheungjoke",
-    "user_url": "https://www.threads.com/@joecheungjoke",
-    "text": "8小時",
-    "url": "https://www.threads.com/@joecheungjoke/post/DgNeQgHj4OR",
-    "likes": 0,
-    "replies": 0,
-    "time": 1795711958,
-    "time_str": "8小時",
-    "theme": "詐騙",
-    "last_seen": 1795740758,
-    "source": "Threads Web",
-    "first_seen": 1795711958
   }
 ];
