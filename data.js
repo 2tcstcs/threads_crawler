@@ -1,5 +1,20 @@
 window.crawledData = [
   {
+    "id": "DgnRut9kmsF",
+    "username": "fantasticabroad",
+    "user_url": "https://www.threads.com/@fantasticabroad",
+    "text": "請問有沒有在銀行工作或常常處理外匯結售的人可以告訴我：\n為什麼第一銀行竟然不准我週末線上換匯？\n什麼叫「非營業日」不能換匯？\n為什麼要搞得這麼不方便？",
+    "url": "https://www.threads.com/@fantasticabroad/post/DgnRut9kmsF",
+    "likes": 0,
+    "replies": 0,
+    "time": 1796575198,
+    "time_str": "3小時",
+    "theme": "銀行",
+    "last_seen": 1796585998,
+    "source": "Threads Web",
+    "first_seen": 1796575198
+  },
+  {
     "id": "Dgi9L3DD0I-",
     "username": "theintrovertlife2025",
     "user_url": "https://www.threads.com/@theintrovertlife2025",
