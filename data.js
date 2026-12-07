@@ -1,5 +1,20 @@
 window.crawledData = [
   {
+    "id": "DgoJ6Ygk0Ce",
+    "username": "yellow_5239",
+    "user_url": "https://www.threads.com/@yellow_5239",
+    "text": "1小時",
+    "url": "https://www.threads.com/@yellow_5239/post/DgoJ6Ygk0Ce",
+    "likes": 0,
+    "replies": 0,
+    "time": 1796603785,
+    "time_str": "1小時",
+    "theme": "詐騙",
+    "last_seen": 1796607385,
+    "source": "Threads Web",
+    "first_seen": 1796603785
+  },
+  {
     "id": "DgnRut9kmsF",
     "username": "fantasticabroad",
     "user_url": "https://www.threads.com/@fantasticabroad",
@@ -13,6 +28,21 @@ window.crawledData = [
     "last_seen": 1796585998,
     "source": "Threads Web",
     "first_seen": 1796575198
+  },
+  {
+    "id": "DgnNr8ykuZk",
+    "username": "nataliehsu0722",
+    "user_url": "https://www.threads.com/@nataliehsu0722",
+    "text": "這一位 我懷疑是 假的 \n沒有任何串文、所有回覆都只是要別人追\n發訊息請他確認\n目前都沒回覆欸…",
+    "url": "https://www.threads.com/@nataliehsu0722/post/DgnNr8ykuZk",
+    "likes": 0,
+    "replies": 0,
+    "time": 1796574985,
+    "time_str": "9小時",
+    "theme": "詐騙",
+    "last_seen": 1796607385,
+    "source": "Threads Web",
+    "first_seen": 1796574985
   },
   {
     "id": "Dgi9L3DD0I-",
