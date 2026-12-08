@@ -1,5 +1,20 @@
 window.crawledData = [
   {
+    "id": "Dgre6OPE1AV",
+    "username": "davidd123789",
+    "user_url": "https://www.threads.com/@davidd123789",
+    "text": "收到秀泰簡訊",
+    "url": "https://www.threads.com/@davidd123789/post/Dgre6OPE1AV",
+    "likes": 0,
+    "replies": 0,
+    "time": 1796718548,
+    "time_str": "3小時",
+    "theme": "詐騙",
+    "last_seen": 1796729348,
+    "source": "Threads Web",
+    "first_seen": 1796718548
+  },
+  {
     "id": "DgpM-JIGNxy",
     "username": "harryshouse",
     "user_url": "https://www.threads.com/@harryshouse",
@@ -388,20 +403,5 @@ window.crawledData = [
     "last_seen": 1796607385,
     "source": "Threads Web",
     "first_seen": 1796574985
-  },
-  {
-    "id": "Dgi9L3DD0I-",
-    "username": "theintrovertlife2025",
-    "user_url": "https://www.threads.com/@theintrovertlife2025",
-    "text": "渣打銀行",
-    "url": "https://www.threads.com/@theintrovertlife2025/post/Dgi9L3DD0I-",
-    "likes": 0,
-    "replies": 0,
-    "time": 1796432310,
-    "time_str": "3小時",
-    "theme": "銀行",
-    "last_seen": 1796443110,
-    "source": "Threads Web",
-    "first_seen": 1796432310
   }
 ];
